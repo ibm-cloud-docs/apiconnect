@@ -1,8 +1,8 @@
 ---
 
 copyright:
-   years: 2020, 2024
-lastupdated: "2024-09-04"
+   years: 2020, 2026
+lastupdated: "2026-12-11"
 
 keywords: IBM Cloud, API Connect, Reserved instance, deploy, provision
 
@@ -28,7 +28,7 @@ To provision a new service instance of {{site.data.keyword.apiconnect_short}} Re
 
 1. Use {{site.data.keyword.iamlong}} to create a resource group that will be used for assigning permissions for users to access the service instance that you will   provision.
 
-   For information, see [Assigning access to resources by using access groups](/docs/account?topic=account-access-getstarted).
+   For information, see [Assigning access to resources by using access groups](https://cloud.ibm.com/docs/iam?topic=iam-access-getstarted).
 
 1. Provision your service instance:
 
