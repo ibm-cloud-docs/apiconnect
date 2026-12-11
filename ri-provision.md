@@ -28,7 +28,7 @@ To provision a new service instance of {{site.data.keyword.apiconnect_short}} Re
 
 1. Use {{site.data.keyword.iamlong}} to create a resource group that will be used for assigning permissions for users to access the service instance that you will   provision.
 
-   For information, see [Assigning access to resources by using access groups](https://cloud.ibm.com/docs/iam?topic=iam-access-getstarted).
+   For information, see [Assigning access to resources by using access groups](/docs/account?topic=account-access-getstarted).
 
 1. Provision your service instance:
 
