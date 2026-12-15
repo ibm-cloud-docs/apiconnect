@@ -2,7 +2,7 @@
 
 copyright:
    years: 2020, 2026
-lastupdated: "2026-06-29"
+lastupdated: "2026-12-11"
 
 keywords: IBM Cloud, API Connect Reserved, faq 
 
@@ -73,7 +73,7 @@ If you encounter problems provisioning or using your {{site.data.keyword.apiconn
 {: #faq-content-manage-resources}
 {: faq}
 
-To secure access to resources for your instance and its users, configure a resource group that will be used for assigning permissions for your users. For information, see [Assigning access to resources by using access groups](/docs/account?topic=account-access-getstarted).
+To secure access to resources for your instance and its users, configure a resource group that will be used for assigning permissions for your users. For information, see [Assigning access to resources by using access groups](https://cloud.ibm.com/docs/iam?topic=iam-access-getstarted).
 
 ## How do I add users to my service instance?
 {: #faq-content-add-users}
